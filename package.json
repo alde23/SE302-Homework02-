@@ -1,0 +1,23 @@
+{
+  "name": "se302-homework02-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alde23/SE302-Homework02-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alde23/SE302-Homework02-/issues"
+  },
+  "homepage": "https://github.com/alde23/SE302-Homework02-#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3"
+  }
+}
